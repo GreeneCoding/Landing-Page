@@ -1,0 +1,185 @@
+* {
+    /* border: 1px solid red; */
+    font-family: Roboto,'Times New Roman';
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    padding: 10px 80px 10px 80px;
+    gap: 900px;
+}
+
+.header-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.header-signup-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header-signup {
+    display: flex;
+    justify-content: center;
+    padding: 10px 80px 10px 80px;
+    gap: 500px;
+}
+
+ 
+ul {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    gap: 10px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 18px;
+    color:#E5E7EB;
+}
+
+p.hero-main {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+    margin: 0;
+}
+
+.header,.header-signup, .footer {
+    background-color: #1F2937;
+}
+
+.header p {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.header-links,.hero-secondary,.footer{
+    font-size: 18px;
+    color: #E5E7EB;
+    margin: 0;
+}
+
+button,.signup-background{
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border-radius: 5px;
+}
+
+.signup {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.signup-background {
+    display: flex;
+    margin: 40px;
+    padding: 40px;
+    justify-content: space-around;
+    gap: 10px;
+    width: 600px;
+}
+
+.signup-left{
+    display: flex;
+    flex-direction: column;
+}
+
+.signup-right{
+    display: flex;
+    border:#F9FAF8;
+}
+
+img {
+    flex: 0 1 auto;
+}
+
+.header-signup-left button {
+    max-width: fit-content;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.content-infos {
+    display: flex;
+    gap: 5px;
+}
+
+.infos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.infos img {
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+    border-color: #3882F6;
+}
+
+.random-header {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.testimonial {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    background-color: #E5E7EB;
+    flex-wrap: wrap;
+}
+
+.testimonial p, .signup-left p {
+    margin: 0;
+    max-width: 700px;
+}
+
+.testimonial-text {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.rtl {
+    align-self: flex-end;
+    font-weight: bold;
+}
+
+.testing {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+}
+
+.footer {
+   display: flex;
+   justify-content: center;
+   margin-top: auto;
+}
